@@ -28,7 +28,7 @@ pip install -e .
 Install directly from the repository:
 
 ```bash
-pip install git+https://github.com/yoavpalti/anchors-experiment.git
+pip install git+https://github.com/yoav-palti/anchors-experiment.git
 ```
 
 ## Usage

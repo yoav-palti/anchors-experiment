@@ -38,8 +38,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yoavpalti/anchors-experiment"
-Repository = "https://github.com/yoavpalti/anchors-experiment.git"
+Homepage = "https://github.com/yoav-palti/anchors-experiment"
+Repository = "https://github.com/yoav-palti/anchors-experiment.git"
 
 [project.scripts]
 anchors-experiment = "tamar_experiment.main:main"
