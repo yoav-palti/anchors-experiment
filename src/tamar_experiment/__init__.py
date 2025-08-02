@@ -1,5 +1,5 @@
 """
-Tamar Experiment - A modern Python project
+Anchors Experiment - A modern Python project
 """
 
 __version__ = "0.1.0"

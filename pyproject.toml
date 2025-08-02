@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "tamar-experiment"
+name = "anchors-experiment"
 version = "0.1.0"
 description = "A modern Python project"
 readme = "README.md"
@@ -38,11 +38,11 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yoavpalti/tamar-experiment"
-Repository = "https://github.com/yoavpalti/tamar-experiment.git"
+Homepage = "https://github.com/yoavpalti/anchors-experiment"
+Repository = "https://github.com/yoavpalti/anchors-experiment.git"
 
 [project.scripts]
-tamar-experiment = "tamar_experiment.main:main"
+anchors-experiment = "tamar_experiment.main:main"
 
 [tool.black]
 line-length = 88

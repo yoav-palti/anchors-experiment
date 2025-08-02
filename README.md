@@ -1,4 +1,4 @@
-# Tamar Experiment
+# Anchors Experiment
 
 A modern Python project with a clean, distributable structure.
 
@@ -28,7 +28,7 @@ pip install -e .
 Install directly from the repository:
 
 ```bash
-pip install git+https://github.com/yourusername/tamar-experiment.git
+pip install git+https://github.com/yoavpalti/anchors-experiment.git
 ```
 
 ## Usage
@@ -36,7 +36,7 @@ pip install git+https://github.com/yourusername/tamar-experiment.git
 ### As a Command Line Tool
 
 ```bash
-tamar-experiment
+anchors-experiment
 ```
 
 ### As a Python Module

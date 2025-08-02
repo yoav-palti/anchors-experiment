@@ -4,7 +4,7 @@ Main entry point for the tamar_experiment package.
 
 def main():
     """Main function that runs when the package is executed."""
-    print("Hello from Tamar Experiment!")
+    print("Hello from Anchors Experiment!")
     print("This is a modern Python project structure.")
 
 def greet(name: str) -> str:
